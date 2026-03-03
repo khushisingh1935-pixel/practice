@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h1{
+    font-size: 100px;
+    color: aliceblue;
+    backdrop-filter: brightness(0.5);
+    letter-spacing: 4px;
+}
+.btn{
+    background-color: black;
+    color: white;
+    padding: 20px 40px;
+    font-size: 25px;
+    border: 4px solid;
+    cursor: pointer;
+    transition: 1s background-color;
+    white-space: nowrap;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+.split{
+    width: 50%;
+    height: 100%;
+    top: 0;
+}
+.split.left{
+    position: absolute;
+    right: 0;
+    background-color: lightpink;
+    background-image: url("https://www.aptronixindia.com/cdn/shop/files/bd86b37c-1ef6-4289-9018-62d66ce09288.png?v=1762584720&width=1946");
+    background-size: cover;
+}
+.split.right{
+    position: absolute;
+    left: 0;
+    background-color: lightblue;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ecF010m_0ikOXEotQjvaGYwtrYkBss573g&s");
+    background-size: cover;
+}
+.active-left .left{
+    width: 75%;
+}
+.active-left .right{
+    width: 25%;
+}
+.active-right .left{
+    width: 25%;
+}
+.active-right .right{
+    width: 75%;
+}
+.left, .right{
+    transition: 2s ease-in-out;
+}
