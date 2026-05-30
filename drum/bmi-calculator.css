@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    text-align: left;
+    align-items: center;
+    font-family: "Courier New", monospace;
+    background: linear-gradient(135deg,#9bd8b5,#79c27f);
+}
+.container{
+   max-height: 400px;
+   margin-top: 20px;
+   padding: 25px;
+   border-radius: 10px;
+ background: linear-gradient(180deg,#b8e6c6,#a6dbc0);
+ box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+.container input{
+    width: 100%;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    background-color:#f7f7f7;
+    border:1px solid #dcdcdc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.calculate{
+ background: linear-gradient(180deg,#6fd08a,#56b872);
+    border: none;
+    border-radius: 6px;
+    margin: 4px 8px;
+    width:100%;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 10px 0;
+}
+.text{
+    margin-left: 0px;
+}
+.result{
+    background-color:#f7f7f7;
+    border: none;
+    border-radius: 6px;
+    margin: 4px 8px;
+    width:100%;
+    padding: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 10px 0;
+}

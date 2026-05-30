@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculator</title>
+    <link rel="stylesheet" href="loan-calculator.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1>Loan Calculator</h1>
+        <label class = "loan-amt">Loan Amount $</label><br>
+        <input type = "number" id = "amount" oninput = "calculateLoan()"><br>
+        <label class = "intrest-amt">Intrest Rate %</label><br>
+        <input type = "number" id = "intrest" oninput = "calculateLoan()"><br>
+        <label class = "time">Months to Pay</label><br>
+        <input type = "number" id = "months" oninput = "calculateLoan()"><br>
+        <p>Monthly Payment:<span id = "result"></span></p><br>
+    </div>
+    <script src="loan-calculator.js"></script>
+</body>
+</html>
